@@ -1,1 +1,30 @@
-/* В этом файле будут храниться все значения переменных в исходном состоянии, а так же их изменения в зависимости от ширины устройства */
+/* Общие значения проекта. */
+:root {
+  --main-font: 'Inter', sans-serif;
+  --accent-font: 'PressStart2P', fantasy;
+  --font-weight-regular: 400;
+  --font-weight-bold: 700;
+  --text-size: 18px;
+  --button-text-size: 14px;
+  --accent-color: #000;
+  --background-color: #fff;
+  --contour-color: #000;
+  --animation-fill-color: #ff0000;
+  --label-stroke-color: #fff;
+  --gradient-line-color: #d3d3d3;
+  --background-gradient-top: #e7e7e7;
+  --background-gradient-bottom: #1a1a1a;
+  --content-width: clamp(320px, 100%, 700px);
+  --header-logo-size: clamp(49px, 43.9px + 1.36vw, 65px);
+  --header-title-size: clamp(14px, 10.77px + 0.86vw, 23px);
+  --header-padding: clamp(120px, 117.2px + 0.75vw, 128px);
+  --page-gap: 100px;
+  --card-gap: 50px;
+  --border-size: 2px;
+}
+
+@media (width <= 375px) {
+  :root {
+    --header-logo-size: clamp(42px, 13.07vw, 49px);
+  }
+}

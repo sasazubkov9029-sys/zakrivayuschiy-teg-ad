@@ -4,6 +4,9 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Закрывающий тег</title>
+    <link rel="icon" href="./images/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="./svg/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./images/apple-touch-icon.png" sizes="180x180" />
     <link rel="stylesheet" href="./fonts/fonts.css" />
     <link rel="stylesheet" href="./styles/variables.css" />
     <link rel="stylesheet" href="./styles/globals.css" />
@@ -11,8 +14,301 @@
     <link rel="stylesheet" href="./styles/animations.css" />
   </head>
   <body class="page">
-    <header class="header"></header>
-    <main></main>
+    <header class="header">
+      <h1 class="header__logo">&lt;/HTML&gt;</h1>
+      <p class="header__title">Закрывающий тег</p>
+    </header>
+    <main class="main">
+      <ul class="cards">
+          <li>
+            <article class="card">
+              <h2 class="card__title">Фритрек и нулевой спринт: Подготовка к работе</h2>
+              <div class="card__image-wrapper">
+                <img
+                  class="card__image card__image_filter_original"
+                  src="./images/van-preview.png"
+                  alt="Пиксельный рисунок фургона у дерева на фоне ночного неба"
+                  loading="lazy"
+                />
+                <span class="card__label" aria-hidden="true">&lt;start&gt;</span>
+              </div>
+              <div class="card__content">
+                <p>Начало курса: знакомство с основами вёрстки, рабочей средой и инструментами, необходимыми для дальнейших практических заданий.</p>
+                <p>Место для личной заметки.</p>
+                <div class="card__actions">
+                  <button class="card__icon-button" type="button" aria-label="Отметить карточку">
+                    <svg class="like-icon" viewBox="0 0 39 36" width="39" height="36" aria-hidden="true">
+                      <g class="heart">
+                        <path class="core" d="M12 12H15V15H18V18H21V15H24V12H27V15H30V18H27V21H24V24H21V27H18V24H15V21H12V18H9V15H12Z" />
+                        <path class="main-body" fill-rule="evenodd" d="M9 9H15V12H18V15H21V12H24V9H30V12H33V18H30V21H27V24H24V27H21V30H18V27H15V24H12V21H9V18H6V12H9Z M12 12H15V15H18V18H21V15H24V12H27V15H30V18H27V21H24V24H21V27H18V24H15V21H12V18H9V15H12Z" />
+                        <path class="contour" fill-rule="evenodd" d="M9 6H15V9H18V12H21V9H24V6H30V9H33V12H36V18H33V21H30V24H27V27H24V30H21V33H18V30H15V27H12V24H9V21H6V18H3V12H6V9H9Z M9 9H15V12H18V15H21V12H24V9H30V12H33V18H30V21H27V24H24V27H21V30H18V27H15V24H12V21H9V18H6V12H9Z" />
+                      </g>
+                      <path class="sparks" d="M0 0H3V3H0Z M36 0H39V3H36Z M0 24H3V27H0Z M36 24H39V27H36Z M9 33H12V36H9Z M27 33H30V36H27Z" />
+                    </svg>
+                  </button>
+                  <button class="button card__like-button" type="button">
+                    <span class="button__text">Like</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="card">
+              <h2 class="card__title">1 спринт: Я — чистый лист</h2>
+              <div class="card__image-wrapper">
+                <img
+                  class="card__image card__image_filter_sepia"
+                  src="./images/van-preview.png"
+                  alt="Пиксельный рисунок фургона у дерева на фоне ночного неба"
+                  loading="lazy"
+                />
+                <span class="card__label" aria-hidden="true">&lt;html&gt;</span>
+              </div>
+              <div class="card__content">
+                <p>Первый этап посвящён семантической разметке, стилизации элементов и созданию страницы по макету.</p>
+                <p>Место для личной заметки.</p>
+                <div class="card__actions">
+                  <button class="card__icon-button" type="button" aria-label="Отметить карточку">
+                    <svg class="like-icon" viewBox="0 0 39 36" width="39" height="36" aria-hidden="true">
+                      <g class="heart">
+                        <path class="core" d="M12 12H15V15H18V18H21V15H24V12H27V15H30V18H27V21H24V24H21V27H18V24H15V21H12V18H9V15H12Z" />
+                        <path class="main-body" fill-rule="evenodd" d="M9 9H15V12H18V15H21V12H24V9H30V12H33V18H30V21H27V24H24V27H21V30H18V27H15V24H12V21H9V18H6V12H9Z M12 12H15V15H18V18H21V15H24V12H27V15H30V18H27V21H24V24H21V27H18V24H15V21H12V18H9V15H12Z" />
+                        <path class="contour" fill-rule="evenodd" d="M9 6H15V9H18V12H21V9H24V6H30V9H33V12H36V18H33V21H30V24H27V27H24V30H21V33H18V30H15V27H12V24H9V21H6V18H3V12H6V9H9Z M9 9H15V12H18V15H21V12H24V9H30V12H33V18H30V21H27V24H24V27H21V30H18V27H15V24H12V21H9V18H6V12H9Z" />
+                      </g>
+                      <path class="sparks" d="M0 0H3V3H0Z M36 0H39V3H36Z M0 24H3V27H0Z M36 24H39V27H36Z M9 33H12V36H9Z M27 33H30V36H27Z" />
+                    </svg>
+                  </button>
+                  <button class="button card__like-button" type="button">
+                    <span class="button__text">Like</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="card">
+              <h2 class="card__title">1 спринт: А если не получится?</h2>
+              <div class="card__image-wrapper">
+                <img
+                  class="card__image card__image_filter_saturate"
+                  src="./images/van-preview.png"
+                  alt="Пиксельный рисунок фургона у дерева на фоне ночного неба"
+                  loading="lazy"
+                />
+                <span class="card__label" aria-hidden="true">&lt;css&gt;</span>
+              </div>
+              <div class="card__content">
+                <p>Работа над первой вёрсткой включает поиск ошибок, проверку результата и последовательное исправление несоответствий.</p>
+                <p>Место для личной заметки.</p>
+                <div class="card__actions">
+                  <button class="card__icon-button" type="button" aria-label="Отметить карточку">
+                    <svg class="like-icon" viewBox="0 0 39 36" width="39" height="36" aria-hidden="true">
+                      <g class="heart">
+                        <path class="core" d="M12 12H15V15H18V18H21V15H24V12H27V15H30V18H27V21H24V24H21V27H18V24H15V21H12V18H9V15H12Z" />
+                        <path class="main-body" fill-rule="evenodd" d="M9 9H15V12H18V15H21V12H24V9H30V12H33V18H30V21H27V24H24V27H21V30H18V27H15V24H12V21H9V18H6V12H9Z M12 12H15V15H18V18H21V15H24V12H27V15H30V18H27V21H24V24H21V27H18V24H15V21H12V18H9V15H12Z" />
+                        <path class="contour" fill-rule="evenodd" d="M9 6H15V9H18V12H21V9H24V6H30V9H33V12H36V18H33V21H30V24H27V27H24V30H21V33H18V30H15V27H12V24H9V21H6V18H3V12H6V9H9Z M9 9H15V12H18V15H21V12H24V9H30V12H33V18H30V21H27V24H24V27H21V30H18V27H15V24H12V21H9V18H6V12H9Z" />
+                      </g>
+                      <path class="sparks" d="M0 0H3V3H0Z M36 0H39V3H36Z M0 24H3V27H0Z M36 24H39V27H36Z M9 33H12V36H9Z M27 33H30V36H27Z" />
+                    </svg>
+                  </button>
+                  <button class="button card__like-button" type="button">
+                    <span class="button__text">Like</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="card">
+              <h2 class="card__title">2 спринт: Погоня за идеалом</h2>
+              <div class="card__image-wrapper">
+                <img
+                  class="card__image card__image_filter_hue"
+                  src="./images/van-preview.png"
+                  alt="Пиксельный рисунок фургона у дерева на фоне ночного неба"
+                  loading="lazy"
+                />
+                <span class="card__label" aria-hidden="true">&lt;grid&gt;</span>
+              </div>
+              <div class="card__content">
+                <p>На этом этапе важны точность расположения элементов, разные состояния интерфейса и аккуратное оформление.</p>
+                <p>Место для личной заметки.</p>
+                <div class="card__actions">
+                  <button class="card__icon-button" type="button" aria-label="Отметить карточку">
+                    <svg class="like-icon" viewBox="0 0 39 36" width="39" height="36" aria-hidden="true">
+                      <g class="heart">
+                        <path class="core" d="M12 12H15V15H18V18H21V15H24V12H27V15H30V18H27V21H24V24H21V27H18V24H15V21H12V18H9V15H12Z" />
+                        <path class="main-body" fill-rule="evenodd" d="M9 9H15V12H18V15H21V12H24V9H30V12H33V18H30V21H27V24H24V27H21V30H18V27H15V24H12V21H9V18H6V12H9Z M12 12H15V15H18V18H21V15H24V12H27V15H30V18H27V21H24V24H21V27H18V24H15V21H12V18H9V15H12Z" />
+                        <path class="contour" fill-rule="evenodd" d="M9 6H15V9H18V12H21V9H24V6H30V9H33V12H36V18H33V21H30V24H27V27H24V30H21V33H18V30H15V27H12V24H9V21H6V18H3V12H6V9H9Z M9 9H15V12H18V15H21V12H24V9H30V12H33V18H30V21H27V24H24V27H21V30H18V27H15V24H12V21H9V18H6V12H9Z" />
+                      </g>
+                      <path class="sparks" d="M0 0H3V3H0Z M36 0H39V3H36Z M0 24H3V27H0Z M36 24H39V27H36Z M9 33H12V36H9Z M27 33H30V36H27Z" />
+                    </svg>
+                  </button>
+                  <button class="button card__like-button" type="button">
+                    <span class="button__text">Like</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="card">
+              <h2 class="card__title">2 спринт: О тех, кто рядом</h2>
+              <div class="card__image-wrapper">
+                <img
+                  class="card__image card__image_filter_brightness"
+                  src="./images/van-preview.png"
+                  alt="Пиксельный рисунок фургона у дерева на фоне ночного неба"
+                  loading="lazy"
+                />
+                <span class="card__label" aria-hidden="true">&lt;flex&gt;</span>
+              </div>
+              <div class="card__content">
+                <p>Обсуждение подходов и обратная связь помогают посмотреть на код с другой стороны и найти более понятное решение.</p>
+                <p>Место для личной заметки.</p>
+                <div class="card__actions">
+                  <button class="card__icon-button" type="button" aria-label="Отметить карточку">
+                    <svg class="like-icon" viewBox="0 0 39 36" width="39" height="36" aria-hidden="true">
+                      <g class="heart">
+                        <path class="core" d="M12 12H15V15H18V18H21V15H24V12H27V15H30V18H27V21H24V24H21V27H18V24H15V21H12V18H9V15H12Z" />
+                        <path class="main-body" fill-rule="evenodd" d="M9 9H15V12H18V15H21V12H24V9H30V12H33V18H30V21H27V24H24V27H21V30H18V27H15V24H12V21H9V18H6V12H9Z M12 12H15V15H18V18H21V15H24V12H27V15H30V18H27V21H24V24H21V27H18V24H15V21H12V18H9V15H12Z" />
+                        <path class="contour" fill-rule="evenodd" d="M9 6H15V9H18V12H21V9H24V6H30V9H33V12H36V18H33V21H30V24H27V27H24V30H21V33H18V30H15V27H12V24H9V21H6V18H3V12H6V9H9Z M9 9H15V12H18V15H21V12H24V9H30V12H33V18H30V21H27V24H24V27H21V30H18V27H15V24H12V21H9V18H6V12H9Z" />
+                      </g>
+                      <path class="sparks" d="M0 0H3V3H0Z M36 0H39V3H36Z M0 24H3V27H0Z M36 24H39V27H36Z M9 33H12V36H9Z M27 33H30V36H27Z" />
+                    </svg>
+                  </button>
+                  <button class="button card__like-button" type="button">
+                    <span class="button__text">Like</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="card">
+              <h2 class="card__title">3 спринт: Обходные стратегии</h2>
+              <div class="card__image-wrapper">
+                <img
+                  class="card__image card__image_filter_contrast"
+                  src="./images/van-preview.png"
+                  alt="Пиксельный рисунок фургона у дерева на фоне ночного неба"
+                  loading="lazy"
+                />
+                <span class="card__label" aria-hidden="true">&lt;media&gt;</span>
+              </div>
+              <div class="card__content">
+                <p>Адаптивность требует учитывать разные размеры экранов, темизацию и поведение содержимого при изменении ширины.</p>
+                <p>Место для личной заметки.</p>
+                <div class="card__actions">
+                  <button class="card__icon-button" type="button" aria-label="Отметить карточку">
+                    <svg class="like-icon" viewBox="0 0 39 36" width="39" height="36" aria-hidden="true">
+                      <g class="heart">
+                        <path class="core" d="M12 12H15V15H18V18H21V15H24V12H27V15H30V18H27V21H24V24H21V27H18V24H15V21H12V18H9V15H12Z" />
+                        <path class="main-body" fill-rule="evenodd" d="M9 9H15V12H18V15H21V12H24V9H30V12H33V18H30V21H27V24H24V27H21V30H18V27H15V24H12V21H9V18H6V12H9Z M12 12H15V15H18V18H21V15H24V12H27V15H30V18H27V21H24V24H21V27H18V24H15V21H12V18H9V15H12Z" />
+                        <path class="contour" fill-rule="evenodd" d="M9 6H15V9H18V12H21V9H24V6H30V9H33V12H36V18H33V21H30V24H27V27H24V30H21V33H18V30H15V27H12V24H9V21H6V18H3V12H6V9H9Z M9 9H15V12H18V15H21V12H24V9H30V12H33V18H30V21H27V24H24V27H21V30H18V27H15V24H12V21H9V18H6V12H9Z" />
+                      </g>
+                      <path class="sparks" d="M0 0H3V3H0Z M36 0H39V3H36Z M0 24H3V27H0Z M36 24H39V27H36Z M9 33H12V36H9Z M27 33H30V36H27Z" />
+                    </svg>
+                  </button>
+                  <button class="button card__like-button" type="button">
+                    <span class="button__text">Like</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="card">
+              <h2 class="card__title">3 спринт: Когда опускаются руки</h2>
+              <div class="card__image-wrapper">
+                <img
+                  class="card__image card__image_filter_invert"
+                  src="./images/van-preview.png"
+                  alt="Пиксельный рисунок фургона у дерева на фоне ночного неба"
+                  loading="lazy"
+                />
+                <span class="card__label" aria-hidden="true">&lt;check&gt;</span>
+              </div>
+              <div class="card__content">
+                <p>Сложное задание полезно разделить на небольшие части и проверять каждое изменение отдельно.</p>
+                <p>Место для личной заметки.</p>
+                <div class="card__actions">
+                  <button class="card__icon-button" type="button" aria-label="Отметить карточку">
+                    <svg class="like-icon" viewBox="0 0 39 36" width="39" height="36" aria-hidden="true">
+                      <g class="heart">
+                        <path class="core" d="M12 12H15V15H18V18H21V15H24V12H27V15H30V18H27V21H24V24H21V27H18V24H15V21H12V18H9V15H12Z" />
+                        <path class="main-body" fill-rule="evenodd" d="M9 9H15V12H18V15H21V12H24V9H30V12H33V18H30V21H27V24H24V27H21V30H18V27H15V24H12V21H9V18H6V12H9Z M12 12H15V15H18V18H21V15H24V12H27V15H30V18H27V21H24V24H21V27H18V24H15V21H12V18H9V15H12Z" />
+                        <path class="contour" fill-rule="evenodd" d="M9 6H15V9H18V12H21V9H24V6H30V9H33V12H36V18H33V21H30V24H27V27H24V30H21V33H18V30H15V27H12V24H9V21H6V18H3V12H6V9H9Z M9 9H15V12H18V15H21V12H24V9H30V12H33V18H30V21H27V24H24V27H21V30H18V27H15V24H12V21H9V18H6V12H9Z" />
+                      </g>
+                      <path class="sparks" d="M0 0H3V3H0Z M36 0H39V3H36Z M0 24H3V27H0Z M36 24H39V27H36Z M9 33H12V36H9Z M27 33H30V36H27Z" />
+                    </svg>
+                  </button>
+                  <button class="button card__like-button" type="button">
+                    <span class="button__text">Like</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="card">
+              <h2 class="card__title">Сейчас я здесь</h2>
+              <div class="card__image-wrapper">
+                <img
+                  class="card__image card__image_filter_mix"
+                  src="./images/van-preview.png"
+                  alt="Пиксельный рисунок фургона у дерева на фоне ночного неба"
+                  loading="lazy"
+                />
+                <span class="card__label" aria-hidden="true">&lt;/html&gt;</span>
+              </div>
+              <div class="card__content">
+                <p>Подведение промежуточных итогов: можно собрать ключевые темы, проекты и интересные вопросы для дальнейшего изучения.</p>
+                <p>Место для личной заметки.</p>
+                <div class="card__actions">
+                  <button class="card__icon-button" type="button" aria-label="Отметить карточку">
+                    <svg class="like-icon" viewBox="0 0 39 36" width="39" height="36" aria-hidden="true">
+                      <g class="heart">
+                        <path class="core" d="M12 12H15V15H18V18H21V15H24V12H27V15H30V18H27V21H24V24H21V27H18V24H15V21H12V18H9V15H12Z" />
+                        <path class="main-body" fill-rule="evenodd" d="M9 9H15V12H18V15H21V12H24V9H30V12H33V18H30V21H27V24H24V27H21V30H18V27H15V24H12V21H9V18H6V12H9Z M12 12H15V15H18V18H21V15H24V12H27V15H30V18H27V21H24V24H21V27H18V24H15V21H12V18H9V15H12Z" />
+                        <path class="contour" fill-rule="evenodd" d="M9 6H15V9H18V12H21V9H24V6H30V9H33V12H36V18H33V21H30V24H27V27H24V30H21V33H18V30H15V27H12V24H9V21H6V18H3V12H6V9H9Z M9 9H15V12H18V15H21V12H24V9H30V12H33V18H30V21H27V24H24V27H21V30H18V27H15V24H12V21H9V18H6V12H9Z" />
+                      </g>
+                      <path class="sparks" d="M0 0H3V3H0Z M36 0H39V3H36Z M0 24H3V27H0Z M36 24H39V27H36Z M9 33H12V36H9Z M27 33H30V36H27Z" />
+                    </svg>
+                  </button>
+                  <button class="button card__like-button" type="button">
+                    <span class="button__text">Like</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+          </li>
+      </ul>
+      <button
+        class="button save-button"
+        type="button"
+        aria-haspopup="dialog"
+        aria-controls="save-dialog"
+        onclick="document.getElementById('save-dialog').showModal()"
+      >
+        <svg class="button__icon save-button__icon" aria-hidden="true">
+          <use href="./svg/floppy.svg#floppy"></use>
+        </svg>
+        <span class="button__text">Сохранить на память</span>
+      </button>
+      <dialog class="dialog" id="save-dialog" aria-labelledby="dialog-title">
+        <svg class="dialog__icon" aria-hidden="true">
+          <use href="./svg/floppy.svg#floppy"></use>
+        </svg>
+        <p class="dialog__text" id="dialog-title">Вставьте дискету, чтобы продолжить</p>
+        <form class="dialog__form" method="dialog">
+          <button class="button dialog__button" type="submit">
+            <span class="button__text">ОК</span>
+          </button>
+        </form>
+      </dialog>
+    </main>
     <script src="./scripts/like.js"></script>
   </body>
 </html>
